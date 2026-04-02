@@ -1,0 +1,35 @@
+# --- IDE & Editors ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Composer (Зависимости) ---
+# Исключаем папку vendor, так как она восстанавливается командой composer install
+/vendor/
+
+# --- Конфиденциальные данные ---
+# Файлы с паролями от БД и ключами API
+.env
+.env.local
+.env.*.local
+config/db_config.php
+
+# --- Логи и Кэш ---
+*.log
+/logs/
+/cache/
+/runtime/
+/temp/
+
+# --- Системные файлы ---
+.DS_Store
+Thumbs.db
+
+# --- Frontend (если используете сборщики) ---
+node_modules/
+npm-debug.log*
+dist/
